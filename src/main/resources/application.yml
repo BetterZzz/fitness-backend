@@ -5,13 +5,13 @@ spring:
   application:
     name: fitness-backend
   datasource:
-    driver-class-name: org.h2.Driver
-    url: jdbc:h2:mem:fitness;MODE=MySQL;DATABASE_TO_UPPER=false;DB_CLOSE_DELAY=-1
-    username: sa
-    password:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: ${FITNESS_DB_URL:jdbc:mysql://localhost:3306/fitness?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true}
+    username: ${FITNESS_DB_USERNAME:root}
+    password: ${FITNESS_DB_PASSWORD:}
   sql:
     init:
-      mode: always
+      mode: never
 
 mybatis-plus:
   configuration:
