@@ -11,9 +11,12 @@ public class Store {
     @TableId(type = IdType.AUTO)
     private Long id;
     private String brandId;
+    private String code;
     private String name;
     private String address;
     private String phone;
+    private String businessHours;
+    private Integer capacity;
     private String status;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
@@ -32,6 +35,14 @@ public class Store {
 
     public void setBrandId(String brandId) {
         this.brandId = brandId;
+    }
+
+    public String getCode() {
+        return code;
+    }
+
+    public void setCode(String code) {
+        this.code = code;
     }
 
     public String getName() {
@@ -56,6 +67,22 @@ public class Store {
 
     public void setPhone(String phone) {
         this.phone = phone;
+    }
+
+    public String getBusinessHours() {
+        return businessHours;
+    }
+
+    public void setBusinessHours(String businessHours) {
+        this.businessHours = businessHours;
+    }
+
+    public Integer getCapacity() {
+        return capacity;
+    }
+
+    public void setCapacity(Integer capacity) {
+        this.capacity = capacity;
     }
 
     public String getStatus() {

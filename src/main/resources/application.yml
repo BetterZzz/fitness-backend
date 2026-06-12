@@ -6,9 +6,9 @@ spring:
     name: fitness-backend
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: ${FITNESS_DB_URL:jdbc:mysql://localhost:3306/fitness?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true}
-    username: ${FITNESS_DB_USERNAME:root}
-    password: ${FITNESS_DB_PASSWORD:}
+    url: jdbc:mysql://localhost:3306/fitness?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: admin
   sql:
     init:
       mode: never
